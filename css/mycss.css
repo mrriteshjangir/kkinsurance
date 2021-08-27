@@ -1,0 +1,321 @@
+html,body
+{
+    overflow-x: hidden; 
+}
+label
+{
+    color: goldenrod;
+}
+.kklogo1
+{
+    display: none;
+}
+.kklogo2
+{
+    display: block;
+    width:30%;
+    height:auto;
+    margin: auto auto auto 10px;
+}
+.map
+{
+    border: 1px solid goldenrod;
+    border-radius: 5px; 
+}
+a
+{
+    color: white;
+}
+a:hover
+{
+    color: goldenrod;
+}
+.agile-contact-top a
+{
+    color:black ;
+}
+.agile-contact-top a:hover,.v4-content a:hover
+{
+    color:goldenrod;
+}
+.list-group-item p
+{
+    color: goldenrod;
+    cursor: pointer;
+    margin: 0 ;
+    padding:0 ;
+}
+
+.tt
+{
+    display:none;
+}
+.tl
+{
+    display:block;
+}
+.navbar-toggler-icon 
+{
+    background-color: goldenrod;
+    border-radius:5px;
+    padding: 5px!important;
+}
+.mn:hover
+{
+    background-color: black!important;
+}
+.modal-content
+{
+    background-color: none;
+    border:none;
+}
+.model-body{
+    background-color: none;
+}
+.icon_instagram
+{
+    background:#f568c8; 
+}
+.icon_linkedin
+{
+    background-color: dodgerblue;
+}
+#more1 
+{
+    display: none;
+}
+header
+{
+    background:black;
+}
+.fab
+{
+    border-radius: 50%;
+}
+.navbar-light 
+{
+    padding: 0.4em 5em;
+    position: absolute;
+    z-index: 999;
+    width: 60%;
+    left: 40%;
+    top: 6%;
+    background-color: transparent;
+    border-radius: 70px;
+}
+.nav-link
+{
+    padding: 20px 15px!important;
+    font-size:1.1em!important;
+    letter-spacing: 0px;
+}
+.flyr
+{
+    width:100%;
+    max-height:550px
+}
+address p
+{
+    display: inline;
+}
+.main-title-agile,.card-title
+{
+    text-decoration:underline!important;
+}
+.btitle
+{
+    color:#800020;
+    text-decoration:underline;
+    font-size:3rem;
+}
+.bnote
+{
+    color:black;
+    font-size:2em;
+    font-weight: bold;
+}
+.fa-angle-left{
+    padding-left:5px
+}
+
+span .text-danger{
+    color:tomato!important;
+}
+
+.home-big{
+    background: black;
+    border-radius: 5px;
+}
+
+.home-card{
+    border-radius: none;
+    border: none;
+    width: ;
+}
+.home-card img{
+    height: auto;
+}
+.card-body{
+    border-radius: none;
+    background-color:black;
+    color:goldenrod;
+}
+.slogan{
+    font-size: 30px;
+    text-decoration: underline;
+}
+.about-title{
+    margin-left: -15px;
+    margin-right: -15px;
+    background-color: khaki;
+    color:black;
+    border-radius: 5px;
+}
+.about-page{
+    margin-left: -15px;
+    margin-right: -15px;
+    background-color: black;
+    color:goldenrod;
+    border-radius: 5px;
+}
+.mobi
+{
+    display: none;
+}
+.pc{
+    display: block;
+}
+@media only screen and (max-width: 600px) 
+{
+    .pc{
+        display: none;
+    }
+    .mobi
+    {
+        display: block;
+    }
+    .about-title{
+        margin-left: -1.2%;
+        margin-right: -1.2%;
+    }
+    .about-page{
+        margin-left: -1.2%;
+        margin-right: -1.2%;
+    }
+    .slogan{
+        font-size: 1em!important;
+    }
+    .btitle
+    {
+        font-size:1.2rem;
+        font-weight: bold;
+    }
+    .bnote
+    {
+        font-size:0.9em;
+    }
+    .tl
+    {
+        display:none;
+    }
+    
+    .kklogo1
+    {
+        display: block;
+        width:50%;
+        height:70px;
+        margin: auto auto auto 10px;
+    }
+    .kklogo2
+    {
+        display: none;
+    }
+    .abt-block 
+    {
+        padding: 2.4em 1.5em 2em;
+    }
+    .map
+    {
+        margin-top: 5px;
+        height:300px!important;
+    }
+    .card
+    {
+        width: 95%;
+        text-align:center;
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    .tt
+    {
+        display:block;
+        width: 95%;
+        text-align:center;
+        margin-right: auto;
+        margin-left: auto;
+    }
+    .ser
+    {
+        display:block;
+        width: 95%;
+        border-radius:5px;
+        margin-right: auto;
+        margin-left: auto;
+    }
+        
+    .ins-sec1 
+    {
+        margin-top: 1rem;
+    }
+    .navbar-light 
+    {
+        padding: 0.4em 2em;
+        position: absolute;
+        z-index: 999;
+        width: 40%;
+        left: 60%;
+        top: 2%;
+        background-color: black;
+        border-radius: 5px;
+        font-size:12px;
+    }
+    .nav-link
+    {
+        padding: 10px 10px!important;
+        font-size:.9em!important;
+        letter-spacing: 1px;
+    }
+    .flyr
+    {
+        width:100%;
+        height:15rem!important;
+    }
+    
+    .footv4-left
+    {
+        margin-top:5%;
+    }
+    span.title-line 
+    {
+        height: 30px;
+    }
+
+    .home-big
+    {
+        background: none;
+        border-radius: none;
+    }
+
+    .home-card
+    {
+        border-radius:5px;
+        border: 1px solid white;
+    }
+    .home-body{
+        border-radius:0 0 5px 5px;
+    }
+    .ex-star{
+        display: none;
+    }
+}
