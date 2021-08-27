@@ -1,0 +1,11 @@
+.rateus li.star {
+    list-style: none;
+    display: inline-block;
+    cursor: pointer;
+    color: white;
+    font-size: 30px;
+}
+
+.rateus li.star.selected {
+    color: rgb(255, 110, 0);
+}
