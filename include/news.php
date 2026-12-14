@@ -1,8 +1,9 @@
 <?php
 
-  $url_news="http://newsapi.org/v2/everything?domains=insurancejournal.com&q=insurance&sortBy=publishedAt&apiKey=5c1828c0251b4a83938e9b21b7070ff5";
-  $response=file_get_contents($url_news);
-  $NewsData=json_decode($response) ;
+  $newsApiKey = (string) getenv('NEWS_API_KEY');
+  $url_news="http://newsapi.org/v2/everything?domains=insurancejournal.com&q=insurance&sortBy=publishedAt&apiKey=" . rawurlencode($newsApiKey) . "";
+  $response=$newsApiKey !== '' ? @file_get_contents($url_news) : false;
+  $NewsData=json_decode($response ?: '{"articles":[]}') ;
    
   $news_count = 0;
   $news_html = '';
@@ -11,7 +12,7 @@
 
 ?>
 <?php 
-    foreach ($NewsData->articles as $News)
+    foreach (($NewsData->articles ?? []) as $News)
     {
       $active_class = "";
       if(!$news_count) 

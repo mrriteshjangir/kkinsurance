@@ -1,0 +1,17 @@
+name: Validate provider configuration
+on:
+  push:
+    branches: [cleanup/provider-config]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - name: Lint PHP sources
+        run: find . -name '*.php' -print0 | xargs -0 -n 1 php -l
