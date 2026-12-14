@@ -15,3 +15,5 @@ jobs:
           persist-credentials: false
       - name: Lint PHP sources
         run: find . -name '*.php' -print0 | xargs -0 -n 1 php -l
+      - name: Verify configuration behavior without contacting providers
+        run: php scripts/provider-config.test.php
