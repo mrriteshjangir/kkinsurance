@@ -52,7 +52,7 @@
 ?>
 <div class="jumbotron mb-0" style="background-color: khaki;">
   <div class="container-fluid text-center">
-    <h3 class="main-title-agile"><i class="fa fa-star ex-star blink-me" style="color: goldenrod;margin-right: 2px"></i><i class="fa fa-star blink-me" style="color: goldenrod;margin-right: 2px"></i><i class="fa fa-star blink-me" style="color: goldenrod;margin-right: 2px"></i><?php echo news; ?><i class="fa fa-star blink-me" style="color: goldenrod;margin-left: 2px"></i><i class="fa fa-star blink-me" style="color: goldenrod;margin-left: 2px"></i><i class="fa fa-star ex-star blink-me" style="color: goldenrod;margin-left: 2px" ></i></h3>
+    <h3 class="main-title-agile"><i class="fa fa-star ex-star blink-me" style="color: goldenrod;margin-right: 2px"></i><i class="fa fa-star blink-me" style="color: goldenrod;margin-right: 2px"></i><i class="fa fa-star blink-me" style="color: goldenrod;margin-right: 2px"></i><?php echo defined('news') ? constant('news') : 'News'; ?><i class="fa fa-star blink-me" style="color: goldenrod;margin-left: 2px"></i><i class="fa fa-star blink-me" style="color: goldenrod;margin-left: 2px"></i><i class="fa fa-star ex-star blink-me" style="color: goldenrod;margin-left: 2px" ></i></h3>
     <span class="title-line">
                </span>  
     <div id='news' class='carousel slide mt-1' data-ride='carousel' data-interval="2500">
