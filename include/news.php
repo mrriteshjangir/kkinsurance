@@ -1,8 +1,9 @@
 <?php
 
-  $url_news="http://newsapi.org/v2/everything?domains=insurancejournal.com&q=insurance&sortBy=publishedAt&apiKey=5c1828c0251b4a83938e9b21b7070ff5";
-  $response=file_get_contents($url_news);
-  $NewsData=json_decode($response) ;
+  $newsApiKey = (string) getenv('NEWS_API_KEY');
+  $url_news="http://newsapi.org/v2/everything?domains=insurancejournal.com&q=insurance&sortBy=publishedAt&apiKey=" . rawurlencode($newsApiKey) . "";
+  $response=$newsApiKey !== '' ? @file_get_contents($url_news) : false;
+  $NewsData=json_decode($response ?: '{"articles":[]}') ;
    
   $news_count = 0;
   $news_html = '';
@@ -11,7 +12,7 @@
 
 ?>
 <?php 
-    foreach ($NewsData->articles as $News)
+    foreach (($NewsData->articles ?? []) as $News)
     {
       $active_class = "";
       if(!$news_count) 
@@ -51,7 +52,7 @@
 ?>
 <div class="jumbotron mb-0" style="background-color: khaki;">
   <div class="container-fluid text-center">
-    <h3 class="main-title-agile"><i class="fa fa-star ex-star blink-me" style="color: goldenrod;margin-right: 2px"></i><i class="fa fa-star blink-me" style="color: goldenrod;margin-right: 2px"></i><i class="fa fa-star blink-me" style="color: goldenrod;margin-right: 2px"></i><?php echo news; ?><i class="fa fa-star blink-me" style="color: goldenrod;margin-left: 2px"></i><i class="fa fa-star blink-me" style="color: goldenrod;margin-left: 2px"></i><i class="fa fa-star ex-star blink-me" style="color: goldenrod;margin-left: 2px" ></i></h3>
+    <h3 class="main-title-agile"><i class="fa fa-star ex-star blink-me" style="color: goldenrod;margin-right: 2px"></i><i class="fa fa-star blink-me" style="color: goldenrod;margin-right: 2px"></i><i class="fa fa-star blink-me" style="color: goldenrod;margin-right: 2px"></i><?php echo defined('news') ? constant('news') : 'News'; ?><i class="fa fa-star blink-me" style="color: goldenrod;margin-left: 2px"></i><i class="fa fa-star blink-me" style="color: goldenrod;margin-left: 2px"></i><i class="fa fa-star ex-star blink-me" style="color: goldenrod;margin-left: 2px" ></i></h3>
     <span class="title-line">
                </span>  
     <div id='news' class='carousel slide mt-1' data-ride='carousel' data-interval="2500">
