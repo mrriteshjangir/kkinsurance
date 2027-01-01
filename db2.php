@@ -1,10 +1,10 @@
 <?php
 	date_default_timezone_set('Asia/Kolkata');
 	
-    $servername ='182.50.133.86:3306';
-    $username ='kkadmin';
-    $password ='set-in-env';
-    $dbname = 'kkadmin';
+    $servername = getenv('DB_HOST');
+    $username = getenv('DB_USER');
+    $password = getenv('DB_PASSWORD');
+    $dbname = getenv('DB_NAME');
 
     $conn = new mysqli($servername, $username, $password, $dbname);
     if ($conn->connect_error) 

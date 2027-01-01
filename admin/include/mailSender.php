@@ -22,7 +22,7 @@
     $mail->Host = 'smtpout.secureserver.net';
     $mail->Port = 465;
     $mail->Username = 'key@kkinsuranceservices.com';
-    $mail->Password = 'set-in-env';   
+    $mail->Password = getenv('SMTP_PASSWORD');   
 
     $mail->IsHTML(true);
     $mail->From="key@kkinsuranceservices.com";
@@ -55,7 +55,7 @@
     $mail->Host = 'smtpout.secureserver.net';
     $mail->Port = 465;
     $mail->Username = 'key@kkinsuranceservices.com';
-    $mail->Password = 'set-in-env'; 
+    $mail->Password = getenv('SMTP_PASSWORD'); 
   
     if($path!="")
     {
